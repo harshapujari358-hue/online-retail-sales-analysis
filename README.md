@@ -1,2 +1,46 @@
-# online-retail-sales-analysis
-end to end online retail sales analysis using Python, SQL, Power BI and Tableau
+Online Retail Sales Analysis
+
+Project Overview
+
+An end-to-end data analytics project focused on analysing online retail transactions to identify sales trends, customer purchasing behaviour, and product performance.
+
+Tools & Technologies
+
+* Python – Data Cleaning, Exploratory Data Analysis (EDA)
+* SQL – Data Querying and Analysis
+* Power BI – Interactive Dashboard
+* Tableau – Data Visualisation and Dashboarding
+
+Project Objectives
+
+* Analyse overall sales and revenue performance.
+* Identify top-performing products and countries.
+* Understand customer purchasing behaviour.
+* Analyse monthly, daily, and hourly revenue trends.
+* Measure repeat customer rate and average order value.
+
+Project Structure
+
+* Python/ – Data cleaning and EDA
+* SQL/ – SQL queries
+* PowerBI/ – Power BI dashboard
+* Tableau/ – Tableau dashboard
+
+Key Performance Indicators
+
+* Total Revenue
+* Total Orders
+* Total Customers
+* Average Order Value
+* Revenue per Customer
+* Repeat Customer Rate
+
+Key Insights
+
+Insights and findings will be documented after final validation of the analysis.
+
+Author
+
+Harsha Pujari
+
+Aspiring Data Analyst | Python | SQL | Power BI | Tableau
