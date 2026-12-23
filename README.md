@@ -44,3 +44,15 @@ Author
 Harsha Pujari
 
 Aspiring Data Analyst | Python | SQL | Power BI | Tableau
+
+
+
+
+Dashboard Preview
+
+Power BI Dashboard
+<img width="1167" height="652" alt="Screenshot 2026-12-22 211916" src="https://github.com/user-attachments/assets/e212fbdd-4020-4cdc-af2d-7171d23d634c" />
+
+Tableau Dashboard 
+<img width="1000" height="795" alt="Screenshot 2026-12-22 211632" src="https://github.com/user-attachments/assets/a405c02d-17ba-45fc-96f4-1573eaf79c23" />
+
